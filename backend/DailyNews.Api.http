@@ -1,0 +1,6 @@
+@DailyNews.Api_HostAddress = http://localhost:5198
+
+GET {{DailyNews.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
